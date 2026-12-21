@@ -5,7 +5,7 @@ Desenvolvedor de software em **Recife, PE**. Trabalho no desenvolvimento de apli
 🔗 **[Portfólio](https://dyego-portfolio-ten.vercel.app/)** · 📄 **[Currículo (PDF)](https://dyego-portfolio-ten.vercel.app/curriculo-dyego-santos-melhorado.pdf)** · 💼 **[LinkedIn](https://www.linkedin.com/in/dyego-santos-1bb26210b/)** · ✉️ **[dyegosan14@gmail.com](mailto:dyegosan14@gmail.com)**
 
 <p align="center">
-  <img src="./assets/snake.svg" alt="Animação do gráfico de contribuições (1.060 contribuições)" width="100%" />
+  <img src="./assets/snake.svg" alt="Animação do gráfico de contribuições (últimos 12 meses)" width="100%" />
 </p>
 
 <p align="center">
