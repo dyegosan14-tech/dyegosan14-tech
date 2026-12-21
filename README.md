@@ -5,7 +5,11 @@ Desenvolvedor de software em **Recife, PE**. Trabalho no desenvolvimento de apli
 🔗 **[Portfólio](https://dyego-portfolio-ten.vercel.app/)** · 📄 **[Currículo (PDF)](https://dyego-portfolio-ten.vercel.app/curriculo-dyego-santos-melhorado.pdf)** · 💼 **[LinkedIn](https://www.linkedin.com/in/dyego-santos-1bb26210b/)** · ✉️ **[dyegosan14@gmail.com](mailto:dyegosan14@gmail.com)**
 
 <p align="center">
-  <img src="./assets/snake.svg" alt="Animação do gráfico de contribuições (últimos 12 meses)" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dyegosan14-tech/dyegosan14-tech/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dyegosan14-tech/dyegosan14-tech/output/github-snake.svg" />
+    <img alt="Animação do gráfico de contribuições (Snake)" src="https://raw.githubusercontent.com/dyegosan14-tech/dyegosan14-tech/output/github-snake.svg" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
