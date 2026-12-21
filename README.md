@@ -24,21 +24,30 @@ Desenvolvedor de software em **Recife, PE**. Trabalho no desenvolvimento de apli
 
 ### 🛠️ Stack & Ferramentas
 
+**Frontend & Web**
 <p>
   <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+</p>
+
+**Backend, Automação & Infra**
+<p>
   <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=3fb950" alt="Node.js" />
   <img src="https://img.shields.io/badge/Fastify-161b22?style=flat-square&logo=fastify&logoColor=white" alt="Fastify" />
   <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL_Server-161b22?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/PostgreSQL_/_PostGIS-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQLite_/_DuckDB-161b22?style=flat-square&logo=sqlite&logoColor=58a6ff" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
   <img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
   <img src="https://img.shields.io/badge/GitHub_Actions-161b22?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+</p>
+
+**Dados & Corporativo**
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL_/_PostGIS-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite_/_DuckDB-161b22?style=flat-square&logo=sqlite&logoColor=58a6ff" alt="SQLite" />
+  <img src="https://img.shields.io/badge/SQL_Server-161b22?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927" alt="SQL Server" />
   <img src="https://img.shields.io/badge/TOTVS_RM_/_ERP-161b22?style=flat-square&logoColor=58a6ff" alt="TOTVS RM" />
 </p>
 
